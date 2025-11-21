@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+body {
+  background: radial-gradient(circle at center, #050505 0%, #000 100%);
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+h1 {
+  text-shadow: 0 0 15px #0ff, 0 0 25px #f0f;
+}
+
+p {
+  color: #ccc;
+  margin-top: 0;
+}
+
+.studio {
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(8, 80px);
+  grid-template-rows: repeat(3, 80px);
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.pad {
+  width: 80px;
+  height: 80px;
+  border-radius: 15px;
+  background: #111;
+  border: 2px solid #333;
+  box-shadow: 0 0 10px #000;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.pad.active {
+  border-color: #0ff;
+  box-shadow: 0 0 25px #0ff, 0 0 50px #f0f;
+  background: linear-gradient(45deg, #0ff, #f0f);
+}
+
+button {
+  background: linear-gradient(90deg, #f0f, #0ff);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #fff;
+  text-transform: uppercase;
+  box-shadow: 0 0 20px #0ff;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  position: absolute;
+  bottom: 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+.rock {
+  color: #f0f;
+  text-shadow: 0 0 10px #f0f;
+}
